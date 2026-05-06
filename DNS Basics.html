@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DNS Basics</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">DNS Guide</a>
+
+        <!-- Hamburger Icon -->
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="DNS Concepts.html">DNS Security</a></li>
+            <li><a href="DNS Basics.html">DNS Basics</a></li>
+            <li><a href="Key concepts.html">Key Concepts</a></li>
+            <li><a href="References.html">References</a></li>
+            <li><a href="Grading Scheme.html">Quiz</a></li>
+            <li><a href="About me.html">About Me</a></li>
+        </ul>
+    </div>
+</nav>
+
+
+
+<section class="hero">
+    <h1>DNS Basics</h1>
+    <p>Understanding the basic building blocks of DNS</p>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>What is DNS?</h2>
+        <p>DNS (Domain Name System) is the system that translates domain names into IP addresses. It acts like the internet’s phonebook.</p>
+
+        <h2>DNS Hierarchy</h2>
+        <div class="content-grid">
+            <div class="card">
+                <h3>Root Level</h3>
+                <p>The top of the DNS hierarchy, represented by a dot (.).</p>
+            </div>
+            <div class="card">
+                <h3>TLD Level</h3>
+                <p>Top‑level domains such as .com, .org, .net, .edu.</p>
+            </div>
+            <div class="card">
+                <h3>Second‑Level Domains</h3>
+                <p>Domains registered by individuals or organizations (example.com).</p>
+            </div>
+        </div>
+
+        <h2>Recursive vs Authoritative DNS</h2>
+        <p><strong>Recursive Resolver:</strong> Performs the DNS lookup for the user.</p>
+        <p><strong>Authoritative Server:</strong> Holds the actual DNS records for a domain.</p>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>&copy; Class project by Ahmed Mustaf at KSU. https://ksuweb.github.io/IT3203/</p>
+</footer>
+
+</body>
+</html>
